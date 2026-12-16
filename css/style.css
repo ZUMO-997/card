@@ -176,53 +176,48 @@ a:visited {
     max-width: 880px;
     margin: 0 auto;
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: 1fr 2fr;
     gap: 12px;
     padding: 40px 24px;
+    align-items: start;
   }
 
   .profile {
     grid-column: 1 / 2;
-
     display: grid;
     grid-template-rows: 1fr 1fr;
     gap: 12px;
-
     aspect-ratio: 1 / 2;
     border: 2px solid #1d9bf0;
     border-radius: 20px;
     padding: 12px;
+    margin: 0;
   }
 
   .profile-icon {
     width: 100%;
     aspect-ratio: 1 / 1;
     border-radius: 14px;
+    align-self: start;
   }
 
-  .profile-text h1 {
-    font-size: 1rem;
+  .profile-text {
+    align-self: center;
   }
 
-  .profile-text p {
-    font-size: 0.8rem;
-    line-height: 1.4;
-  }
-
-  /* リンク群 */
   .links {
-    grid-column: 2 / 5;
+    grid-column: 2 / 3;
     grid-template-columns: repeat(3, 1fr);
     gap: 12px;
+    aspect-ratio: 1 / 1;
   }
 
   .link {
     border-radius: 14px;
   }
-}
 
-.link.tumblr {
-    background-size: cover;
+  .link.tumblr {
+    background-size: contain;
     background-position: center;
   }
 }
