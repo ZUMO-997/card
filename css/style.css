@@ -221,6 +221,11 @@ a:visited {
   }
 }
 
+.link.tumblr {
+    background-size: cover;
+    background-position: center;
+  }
+}
 
 @media (max-width: 899px) {
   .profile {
